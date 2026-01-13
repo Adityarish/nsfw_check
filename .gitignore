@@ -1,0 +1,27 @@
+# Mac
+.DS_Store
+
+# PyCharm
+__pycache__/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+*.ipynb_checkpoints/
+
+# Spyder
+.spyderproject/
+.spyproject.json
+
+venv
+.venv
+*.venv
+*venv
+
+.env
+.env.local
+.env.*.local
+
+test1.jpg
+test2.jpg
